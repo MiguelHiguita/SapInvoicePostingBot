@@ -1,0 +1,11 @@
+pandas
+openpyxl
+numpy
+psutil
+pywin32
+websocket-client
+requests
+selenium
+undetected-chromedriver
+python-dotenv
+Pillow
